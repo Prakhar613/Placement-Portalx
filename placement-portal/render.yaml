@@ -2,7 +2,7 @@ services:
   - type: web
     name: campus-placement-portal
     runtime: docker
-        rootDir: placement-portal
+    rootDir: placement-portal
     plan: free
     region: singapore
     healthCheckPath: /api/branches
@@ -19,11 +19,11 @@ services:
         generateValue: true
       - key: SEED_DEMO
         value: "1"
-      - key: Prakhar@2025
-        sync: false   # Render asks you to type this
+      - key: DEMO_PASSWORD
+        sync: false
 
 databases:
   - name: placement-db
     plan: free
     region: singapore
-    ipAllowList: []   # reachable only from your Render services
+    ipAllowList: []
